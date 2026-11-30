@@ -1,6 +1,6 @@
 {
   "source": "https://www.wonder.com/food-delivery-locations",
-  "updatedAt": "2026-11-23T21:31:18.572Z",
+  "updatedAt": "2026-11-30T22:42:37.443Z",
   "locations": [
     {
       "name": "Upper West Side",
@@ -2514,6 +2514,7 @@
       "zip": "20603",
       "slug": "waldorf",
       "timeZone": "America/New_York",
+      "status": "renovation",
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
@@ -2639,6 +2640,20 @@
       "closesAt": 1410,
       "latitude": 39.660162911699,
       "longitude": -77.74555625285
+    },
+    {
+      "name": "Bellingham",
+      "address": "257 Hartford Avenue, Bellingham, MA 02019",
+      "street": "257 Hartford Avenue",
+      "city": "Bellingham",
+      "state": "MA",
+      "zip": "02019",
+      "slug": "bellingham",
+      "timeZone": "America/New_York",
+      "status": "coming-soon",
+      "plannedFor": "December 2026",
+      "latitude": 42.114023826443,
+      "longitude": -71.469664551822
     },
     {
       "name": "Bayside",
@@ -2856,20 +2871,6 @@
       "plannedFor": "January 2027",
       "latitude": 42.456632990169,
       "longitude": -71.021491089944
-    },
-    {
-      "name": "Bellingham",
-      "address": "255 Hartford Ave, Bellingham, MA 02019",
-      "street": "255 Hartford Ave",
-      "city": "Bellingham",
-      "state": "MA",
-      "zip": "02019",
-      "slug": "bellingham",
-      "timeZone": "America/New_York",
-      "status": "coming-soon",
-      "plannedFor": "December 2026",
-      "latitude": 42.114026652921,
-      "longitude": -71.469802170865
     },
     {
       "name": "Locust Point",
