@@ -1,6 +1,6 @@
 {
   "source": "https://www.wonder.com/food-delivery-locations",
-  "updatedAt": "2026-11-30T22:42:37.443Z",
+  "updatedAt": "2026-12-07T23:00:36.147Z",
   "locations": [
     {
       "name": "Upper West Side",
@@ -2008,6 +2008,20 @@
       "longitude": -77.082004130914
     },
     {
+      "name": "Bayside",
+      "address": "215-16 Northern Blvd, Queens, NY 11361",
+      "street": "215-16 Northern Blvd",
+      "city": "Queens",
+      "state": "NY",
+      "zip": "11361",
+      "slug": "bayside",
+      "timeZone": "America/New_York",
+      "status": "coming-soon",
+      "plannedFor": "December 2026",
+      "latitude": 40.76053591008,
+      "longitude": -73.766917343142
+    },
+    {
       "name": "North Bethesda",
       "address": "12240 Rockville Pike, Rockville, MD 20852",
       "street": "12240 Rockville Pike",
@@ -2654,20 +2668,6 @@
       "plannedFor": "December 2026",
       "latitude": 42.114023826443,
       "longitude": -71.469664551822
-    },
-    {
-      "name": "Bayside",
-      "address": "215-16 Northern Blvd, Queens, NY 11361",
-      "street": "215-16 Northern Blvd",
-      "city": "Queens",
-      "state": "NY",
-      "zip": "11361",
-      "slug": "bayside",
-      "timeZone": "America/New_York",
-      "status": "coming-soon",
-      "plannedFor": "December 2026",
-      "latitude": 40.76053591008,
-      "longitude": -73.766917343142
     },
     {
       "name": "Emerson",
