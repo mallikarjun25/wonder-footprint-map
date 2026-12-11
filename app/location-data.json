@@ -1,6 +1,6 @@
 {
   "source": "https://www.wonder.com/food-delivery-locations",
-  "updatedAt": "2026-12-07T23:00:36.147Z",
+  "updatedAt": "2026-12-11T01:03:47.739Z",
   "locations": [
     {
       "name": "Upper West Side",
@@ -2016,8 +2016,9 @@
       "zip": "11361",
       "slug": "bayside",
       "timeZone": "America/New_York",
-      "status": "coming-soon",
-      "plannedFor": "December 2026",
+      "hoursLabel": "Daily · 10:30am–11:30pm",
+      "opensAt": 630,
+      "closesAt": 1410,
       "latitude": 40.76053591008,
       "longitude": -73.766917343142
     },
@@ -2528,7 +2529,6 @@
       "zip": "20603",
       "slug": "waldorf",
       "timeZone": "America/New_York",
-      "status": "renovation",
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
@@ -2664,8 +2664,9 @@
       "zip": "02019",
       "slug": "bellingham",
       "timeZone": "America/New_York",
-      "status": "coming-soon",
-      "plannedFor": "December 2026",
+      "hoursLabel": "Daily · 10:30am–11:30pm",
+      "opensAt": 630,
+      "closesAt": 1410,
       "latitude": 42.114023826443,
       "longitude": -71.469664551822
     },
