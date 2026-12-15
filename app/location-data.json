@@ -1,6 +1,6 @@
 {
   "source": "https://www.wonder.com/food-delivery-locations",
-  "updatedAt": "2026-12-11T01:03:47.739Z",
+  "updatedAt": "2026-12-15T06:48:29.613Z",
   "locations": [
     {
       "name": "Upper West Side",
@@ -574,8 +574,8 @@
     },
     {
       "name": "Stamford",
-      "address": "1131 High Ridge Road, Stamford, CT 06905",
-      "street": "1131 High Ridge Road",
+      "address": "1131 High Ridge Road, Suite 3A, Stamford, CT 06905",
+      "street": "1131 High Ridge Road, Suite 3A",
       "city": "Stamford",
       "state": "CT",
       "zip": "06905",
@@ -584,8 +584,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 41.108952685527,
-      "longitude": -73.547253258064
+      "latitude": 41.108954344649,
+      "longitude": -73.547253595992
     },
     {
       "name": "Fairfield",
@@ -604,8 +604,8 @@
     },
     {
       "name": "Toms River",
-      "address": "1 New Jersey 37, Toms River, NJ 08753",
-      "street": "1 New Jersey 37",
+      "address": "1 New Jersey 37, #102, Toms River, NJ 08753",
+      "street": "1 New Jersey 37, #102",
       "city": "Toms River",
       "state": "NJ",
       "zip": "08753",
@@ -620,8 +620,8 @@
     },
     {
       "name": "Middletown",
-      "address": "1405 New Jersey 35, Middletown Township, NJ 07748",
-      "street": "1405 New Jersey 35",
+      "address": "1405 New Jersey 35, Store #14, Middletown Township, NJ 07748",
+      "street": "1405 New Jersey 35, Store #14",
       "city": "Middletown Township",
       "state": "NJ",
       "zip": "07748",
@@ -630,8 +630,9 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 40.4029477,
-      "longitude": -74.1218017
+      "latitude": 40.3944,
+      "longitude": -74.1157,
+      "coordinatePrecision": "zip"
     },
     {
       "name": "Pleasantville",
@@ -711,8 +712,8 @@
     },
     {
       "name": "Nanuet",
-      "address": "44 Rockland Plaza, Nanuet, NY 10954",
-      "street": "44 Rockland Plaza",
+      "address": "44 Rockland Plaza, Store #21, Nanuet, NY 10954",
+      "street": "44 Rockland Plaza, Store #21",
       "city": "Nanuet",
       "state": "NY",
       "zip": "10954",
@@ -721,13 +722,13 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 41.098416998615,
-      "longitude": -74.015960665736
+      "latitude": 41.098418215672,
+      "longitude": -74.015961428792
     },
     {
       "name": "Northeast Philly",
-      "address": "2327 Cottman Avenue, Philadelphia, PA 19149",
-      "street": "2327 Cottman Avenue",
+      "address": "2327 Cottman Avenue, #54, Philadelphia, PA 19149",
+      "street": "2327 Cottman Avenue, #54",
       "city": "Philadelphia",
       "state": "PA",
       "zip": "19149",
@@ -736,8 +737,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 40.047645662385,
-      "longitude": -75.059639942159
+      "latitude": 40.047645657658,
+      "longitude": -75.059641302264
     },
     {
       "name": "Newtown Square",
@@ -756,8 +757,8 @@
     },
     {
       "name": "Brick",
-      "address": "56 Chambers Bridge Road, Brick Township, NJ 08723",
-      "street": "56 Chambers Bridge Road",
+      "address": "56 Chambers Bridge Road, Suite 16, Brick Township, NJ 08723",
+      "street": "56 Chambers Bridge Road, Suite 16",
       "city": "Brick Township",
       "state": "NJ",
       "zip": "08723",
@@ -766,13 +767,14 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 40.0573592,
-      "longitude": -74.1386163
+      "latitude": 40.0389,
+      "longitude": -74.1109,
+      "coordinatePrecision": "zip"
     },
     {
       "name": "Shrewsbury Plaza",
-      "address": "490 Shrewsbury Plaza, Shrewsbury, NJ 07702",
-      "street": "490 Shrewsbury Plaza",
+      "address": "490 Shrewsbury Plaza, Plaza B, Shrewsbury, NJ 07702",
+      "street": "490 Shrewsbury Plaza, Plaza B",
       "city": "Shrewsbury",
       "state": "NJ",
       "zip": "07702",
@@ -832,8 +834,8 @@
     },
     {
       "name": "Hackensack",
-      "address": "100 River Street, Hackensack, NJ 07601",
-      "street": "100 River Street",
+      "address": "100 River Street, Suite C140, Hackensack, NJ 07601",
+      "street": "100 River Street, Suite C140",
       "city": "Hackensack",
       "state": "NJ",
       "zip": "07601",
@@ -842,8 +844,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 40.880399525936,
-      "longitude": -74.041464900903
+      "latitude": 40.880399320975,
+      "longitude": -74.041466654776
     },
     {
       "name": "Port Jefferson",
@@ -877,8 +879,8 @@
     },
     {
       "name": "Rosslyn",
-      "address": "1771 North Pierce Street, Arlington, VA 22209",
-      "street": "1771 North Pierce Street",
+      "address": "1771 North Pierce Street, Unit 100, Arlington, VA 22209",
+      "street": "1771 North Pierce Street, Unit 100",
       "city": "Arlington",
       "state": "VA",
       "zip": "22209",
@@ -887,8 +889,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 38.894102813949,
-      "longitude": -77.07661767946
+      "latitude": 38.894099801562,
+      "longitude": -77.076616050081
     },
     {
       "name": "The Grove Newark",
@@ -1088,8 +1090,8 @@
     },
     {
       "name": "Franconia",
-      "address": "7001 Manchester Boulevard, Alexandria, VA 22310",
-      "street": "7001 Manchester Boulevard",
+      "address": "7001 Manchester Boulevard, Suite F, Alexandria, VA 22310",
+      "street": "7001 Manchester Boulevard, Suite F",
       "city": "Alexandria",
       "state": "VA",
       "zip": "22310",
@@ -1098,8 +1100,8 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 38.763868541541,
-      "longitude": -77.150979696648
+      "latitude": 38.763866001749,
+      "longitude": -77.150979493118
     },
     {
       "name": "Jenkintown",
@@ -1164,8 +1166,8 @@
     },
     {
       "name": "Yardley",
-      "address": "Vansant Drive, Lower Makefield Township, PA 19067",
-      "street": "Vansant Drive",
+      "address": "Vansant Drive, 937, Lower Makefield Township, PA 19067",
+      "street": "Vansant Drive, 937",
       "city": "Lower Makefield Township",
       "state": "PA",
       "zip": "19067",
@@ -1330,8 +1332,8 @@
     },
     {
       "name": "Blue Bell",
-      "address": "960 Dekalb Pike, Blue Bell, PA 19422",
-      "street": "960 Dekalb Pike",
+      "address": "960 Dekalb Pike, Suite 200, Blue Bell, PA 19422",
+      "street": "960 Dekalb Pike, Suite 200",
       "city": "Blue Bell",
       "state": "PA",
       "zip": "19422",
@@ -1340,8 +1342,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 40.165960966503,
-      "longitude": -75.291256507981
+      "latitude": 40.165959925254,
+      "longitude": -75.291260313079
     },
     {
       "name": "Wilmington",
@@ -1376,8 +1378,8 @@
     },
     {
       "name": "Marlton",
-      "address": "500 Route 73 South, Marlton, NJ 08053",
-      "street": "500 Route 73 South",
+      "address": "500 Route 73 South, Suite E2, Marlton, NJ 08053",
+      "street": "500 Route 73 South, Suite E2",
       "city": "Marlton",
       "state": "NJ",
       "zip": "08053",
@@ -1386,13 +1388,13 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 39.898222355478,
-      "longitude": -74.931069416015
+      "latitude": 39.898222940544,
+      "longitude": -74.931067545047
     },
     {
       "name": "Natick",
-      "address": "219 North Main Street, Natick, MA 01760",
-      "street": "219 North Main Street",
+      "address": "219 North Main Street, Suite A-104, Natick, MA 01760",
+      "street": "219 North Main Street, Suite A-104",
       "city": "Natick",
       "state": "MA",
       "zip": "01760",
@@ -1401,8 +1403,8 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 42.30210085636,
-      "longitude": -71.360986210247
+      "latitude": 42.302104075017,
+      "longitude": -71.36098740802
     },
     {
       "name": "Framingham",
@@ -1451,8 +1453,8 @@
     },
     {
       "name": "Media",
-      "address": "1127 West Baltimore Pike, Media, PA 19063",
-      "street": "1127 West Baltimore Pike",
+      "address": "1127 West Baltimore Pike, Suite A, Media, PA 19063",
+      "street": "1127 West Baltimore Pike, Suite A",
       "city": "Media",
       "state": "PA",
       "zip": "19063",
@@ -1461,8 +1463,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 39.913085301967,
-      "longitude": -75.437591268594
+      "latitude": 39.91308405718,
+      "longitude": -75.437592903366
     },
     {
       "name": "Fort Lee",
@@ -1541,8 +1543,8 @@
     },
     {
       "name": "Hackettstown",
-      "address": "1885 New Jersey 57, Hackettstown, NJ 07840",
-      "street": "1885 New Jersey 57",
+      "address": "1885 New Jersey 57, Unit 343, Hackettstown, NJ 07840",
+      "street": "1885 New Jersey 57, Unit 343",
       "city": "Hackettstown",
       "state": "NJ",
       "zip": "07840",
@@ -1551,8 +1553,8 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 40.814864002847,
-      "longitude": -74.841748089498
+      "latitude": 40.814862295702,
+      "longitude": -74.841749056685
     },
     {
       "name": "Potomac Yard",
@@ -1571,8 +1573,8 @@
     },
     {
       "name": "Newington",
-      "address": "3313 Berlin Turnpike, Newington, CT 06111",
-      "street": "3313 Berlin Turnpike",
+      "address": "3313 Berlin Turnpike, Unit 2, Newington, CT 06111",
+      "street": "3313 Berlin Turnpike, Unit 2",
       "city": "Newington",
       "state": "CT",
       "zip": "06111",
@@ -1581,8 +1583,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 41.656568156468,
-      "longitude": -72.725264904141
+      "latitude": 41.656566661635,
+      "longitude": -72.72526397567
     },
     {
       "name": "Huntington",
@@ -1616,8 +1618,8 @@
     },
     {
       "name": "Annapolis",
-      "address": "2496 Riva Road, Annapolis, MD 21401",
-      "street": "2496 Riva Road",
+      "address": "2496 Riva Road, Suite 450, Annapolis, MD 21401",
+      "street": "2496 Riva Road, Suite 450",
       "city": "Annapolis",
       "state": "MD",
       "zip": "21401",
@@ -1626,8 +1628,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 38.981191367704,
-      "longitude": -76.545006226022
+      "latitude": 38.981192932781,
+      "longitude": -76.545004358451
     },
     {
       "name": "Commack",
@@ -1766,8 +1768,8 @@
     },
     {
       "name": "Burlington",
-      "address": "85 Middlesex Turnpike, Burlington, MA 01803",
-      "street": "85 Middlesex Turnpike",
+      "address": "85 Middlesex Turnpike, Space 3080, Burlington, MA 01803",
+      "street": "85 Middlesex Turnpike, Space 3080",
       "city": "Burlington",
       "state": "MA",
       "zip": "01803",
@@ -1776,13 +1778,13 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 42.470907369562,
-      "longitude": -71.210575830072
+      "latitude": 42.470904913483,
+      "longitude": -71.210577668786
     },
     {
       "name": "Cranston",
-      "address": "1000 Chapel View Boulevard, Cranston, RI 02920",
-      "street": "1000 Chapel View Boulevard",
+      "address": "1000 Chapel View Boulevard, #100, Cranston, RI 02920",
+      "street": "1000 Chapel View Boulevard, #100",
       "city": "Cranston",
       "state": "RI",
       "zip": "02920",
@@ -1827,8 +1829,8 @@
     },
     {
       "name": "Peabody",
-      "address": "229 Andover Street, Peabody, MA 01960",
-      "street": "229 Andover Street",
+      "address": "229 Andover Street, #114, Peabody, MA 01960",
+      "street": "229 Andover Street, #114",
       "city": "Peabody",
       "state": "MA",
       "zip": "01960",
@@ -1837,8 +1839,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 42.54653448178,
-      "longitude": -70.946830643974
+      "latitude": 42.546530744376,
+      "longitude": -70.946832394346
     },
     {
       "name": "Brookline",
@@ -1872,8 +1874,8 @@
     },
     {
       "name": "Montgomery Promenade",
-      "address": "3 Nevius Boulevard, Princeton, NJ 08540",
-      "street": "3 Nevius Boulevard",
+      "address": "3 Nevius Boulevard, Suite 670, Princeton, NJ 08540",
+      "street": "3 Nevius Boulevard, Suite 670",
       "city": "Princeton",
       "state": "NJ",
       "zip": "08540",
@@ -2024,8 +2026,8 @@
     },
     {
       "name": "North Bethesda",
-      "address": "12240 Rockville Pike, Rockville, MD 20852",
-      "street": "12240 Rockville Pike",
+      "address": "12240 Rockville Pike, Suite 12240, Rockville, MD 20852",
+      "street": "12240 Rockville Pike, Suite 12240",
       "city": "Rockville",
       "state": "MD",
       "zip": "20852",
@@ -2034,8 +2036,8 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 39.057601768396,
-      "longitude": -77.120584686144
+      "latitude": 39.057603985281,
+      "longitude": -77.12058404052
     },
     {
       "name": "Ocean Township",
@@ -2085,8 +2087,8 @@
     },
     {
       "name": "Bedford",
-      "address": "7 Main Street, Bedford, NH 03110",
-      "street": "7 Main Street",
+      "address": "7 Main Street, Suite #3, Bedford, NH 03110",
+      "street": "7 Main Street, Suite #3",
       "city": "Bedford",
       "state": "NH",
       "zip": "03110",
@@ -2095,8 +2097,9 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 42.9529576,
-      "longitude": -71.4777779
+      "latitude": 42.9403,
+      "longitude": -71.5213,
+      "coordinatePrecision": "zip"
     },
     {
       "name": "Yorktown Heights",
@@ -2116,8 +2119,8 @@
     },
     {
       "name": "Center Valley",
-      "address": "3060 Center Valley Parkway, Center Valley, PA 18034",
-      "street": "3060 Center Valley Parkway",
+      "address": "3060 Center Valley Parkway, STE 802, Center Valley, PA 18034",
+      "street": "3060 Center Valley Parkway, STE 802",
       "city": "Center Valley",
       "state": "PA",
       "zip": "18034",
@@ -2126,8 +2129,9 @@
       "hoursLabel": "Daily · 10:30am–2:00am",
       "opensAt": 630,
       "closesAt": 120,
-      "latitude": 40.5577786,
-      "longitude": -75.4128064
+      "latitude": 40.5396,
+      "longitude": -75.4242,
+      "coordinatePrecision": "zip"
     },
     {
       "name": "Smoketown Station",
@@ -2207,8 +2211,8 @@
     },
     {
       "name": "Mechanicsburg",
-      "address": "5345 Carlisle Pike, Hampden Township, PA 17050",
-      "street": "5345 Carlisle Pike",
+      "address": "5345 Carlisle Pike, Suite 10A, Hampden Township, PA 17050",
+      "street": "5345 Carlisle Pike, Suite 10A",
       "city": "Hampden Township",
       "state": "PA",
       "zip": "17050",
@@ -2217,8 +2221,9 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 40.23980973408,
-      "longitude": -76.982539317049
+      "latitude": 40.2122,
+      "longitude": -77.0265,
+      "coordinatePrecision": "zip"
     },
     {
       "name": "Glen Burnie",
@@ -2252,8 +2257,8 @@
     },
     {
       "name": "Sterling",
-      "address": "20980 Southbank Street, Sterling, VA 20165",
-      "street": "20980 Southbank Street",
+      "address": "20980 Southbank Street, #140, Sterling, VA 20165",
+      "street": "20980 Southbank Street, #140",
       "city": "Sterling",
       "state": "VA",
       "zip": "20165",
@@ -2262,8 +2267,8 @@
       "hoursLabel": "Daily · 10:30am–11:00pm",
       "opensAt": 630,
       "closesAt": 1380,
-      "latitude": 39.034860062573,
-      "longitude": -77.397700990011
+      "latitude": 39.034858838183,
+      "longitude": -77.397702664706
     },
     {
       "name": "Harrisburg",
@@ -2282,8 +2287,8 @@
     },
     {
       "name": "Westwood",
-      "address": "201 University Avenue, Westwood, MA 02090",
-      "street": "201 University Avenue",
+      "address": "201 University Avenue, Suite 401, Westwood, MA 02090",
+      "street": "201 University Avenue, Suite 401",
       "city": "Westwood",
       "state": "MA",
       "zip": "02090",
@@ -2292,8 +2297,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 42.204239448503,
-      "longitude": -71.15334038444
+      "latitude": 42.204239414359,
+      "longitude": -71.153340744977
     },
     {
       "name": "Gaithersburg",
@@ -2312,8 +2317,8 @@
     },
     {
       "name": "Woburn",
-      "address": "103 Commerce Way, Woburn, MA 01801",
-      "street": "103 Commerce Way",
+      "address": "103 Commerce Way, Unit A, Woburn, MA 01801",
+      "street": "103 Commerce Way, Unit A",
       "city": "Woburn",
       "state": "MA",
       "zip": "01801",
@@ -2322,8 +2327,8 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 42.515348,
-      "longitude": -71.136543
+      "latitude": 42.518058207987,
+      "longitude": -71.138350061429
     },
     {
       "name": "Chelmsford",
@@ -2492,8 +2497,8 @@
     },
     {
       "name": "Burtonsville",
-      "address": "15791 Old Columbia Pike, Burtonsville, MD 20866",
-      "street": "15791 Old Columbia Pike",
+      "address": "15791 Old Columbia Pike, Unit 80, Burtonsville, MD 20866",
+      "street": "15791 Old Columbia Pike, Unit 80",
       "city": "Burtonsville",
       "state": "MD",
       "zip": "20866",
@@ -2537,8 +2542,8 @@
     },
     {
       "name": "Millbury",
-      "address": "70 Worcester-Providence Turnpike, Millbury, MA 01527",
-      "street": "70 Worcester-Providence Turnpike",
+      "address": "70 Worcester-Providence Turnpike, Suite 300, Millbury, MA 01527",
+      "street": "70 Worcester-Providence Turnpike, Suite 300",
       "city": "Millbury",
       "state": "MA",
       "zip": "01527",
@@ -2547,13 +2552,14 @@
       "hoursLabel": "Daily · 10:30am–11:30pm",
       "opensAt": 630,
       "closesAt": 1410,
-      "latitude": 42.1967955,
-      "longitude": -71.7776713
+      "latitude": 42.1968,
+      "longitude": -71.7644,
+      "coordinatePrecision": "zip"
     },
     {
       "name": "Eldersburg",
-      "address": "6400 Ridge Road, Sykesville, MD 21784",
-      "street": "6400 Ridge Road",
+      "address": "6400 Ridge Road, Building D, Sykesville, MD 21784",
+      "street": "6400 Ridge Road, Building D",
       "city": "Sykesville",
       "state": "MD",
       "zip": "21784",
